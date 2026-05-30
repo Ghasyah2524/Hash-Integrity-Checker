@@ -1,0 +1,5 @@
+LAPORAN KEUANGAN
+---------------------------
+Pendapatan  : Rp50.000.000
+Pengeluaran : Rp27.000.000
+Laba Bersih : Rp23.000.000
